@@ -1,0 +1,6 @@
+required openpyxl - we can work with excel file(.xlsx)
+
+1) read the Data from excel file
+2) how to write the data into excel
+3) how to navigate and read the data from excel
+4) file--> workbook--> Sheets--> Rows--> Cells

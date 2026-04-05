@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.0.1 (Python 3.12.3 on win32)" generated="2025-02-17T20:42:46.946529" rpa="false" schemaversion="5">
+<suite id="s1" name="Basic Rf1" source="C:\Python Project\pythonProject\Robot\basic_rf1.robot">
+<test id="s1-t1" name="Successful Login" line="10">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-02-17T20:42:47.331208" level="INFO">Opening browser 'edge' to base url 'http://example.com/login'.</msg>
+<msg time="2025-02-17T20:42:48.149696" level="WARN">The msedgedriver version (131.0.2903.86) detected in PATH at C:\Python37\Scripts\msedgedriver.exe might not be compatible with the detected MicrosoftEdge version (132.0.2957.140); currently, msedgedriver 132.0.2957.164 is recommended for MicrosoftEdge 132.*, so it is advised to delete the driver in PATH and retry</msg>
+<msg time="2025-02-17T20:42:59.883383" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-2.png"&gt;&lt;img src="selenium-screenshot-2.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-02-17T20:42:59.884381" level="FAIL">WebDriverException: Message: unknown error: net::ERR_NAME_NOT_RESOLVED
+  (Session info: MicrosoftEdge=132.0.2957.140)
+Stacktrace:
+	GetHandleVerifier [0x0103ACE3+37987]
+	Microsoft::Applications::Events::time_ticks_t::time_ticks_t [0x00EDE1C6+738646]
+	Microsoft::Applications::Events::ILogConfiguration::operator* [0x00CB421A+3482]
+	Microsoft::Applications::Events::ILogConfiguration::GetModules [0x00CB13AA+53994]
+	Microsoft::Applications::Events::ILogConfiguration::GetModules [0x00CA7C91+15313]
+	Microsoft::Applications::Events::ILogConfiguration::GetModules [0x00CA8D15+19541]
+	Microsoft::Applications::Events::ILogConfiguration::GetModules [0x00CA7F28+15976]
+	Microsoft::Applications::Events::ILogConfiguration::GetModules [0x00CA7A44+14724]
+	Microsoft::Applications::Events::ILogConfiguration::GetModules [0x00CA791F+14431]
+	Microsoft::Applications::Events::ILogConfiguration::GetModules [0x00CA62CA+8714]
+	Microsoft::Applications::Events::ILogConfiguration::GetModules [0x00CA652B+9323]
+	Microsoft::Applications::Events::ILogConfiguration::operator* [0x00CB62C6+11846]
+	Microsoft::Applications::Events::GUID_t::GUID_t [0x00D1415D+286557]
+	Microsoft::Applications::Events::GUID_t::GUID_t [0x00CFF52C+201516]
+	Microsoft::Applications::Events::GUID_t::GUID_t [0x00CE1E21+80929]
+	Microsoft::Applications::Events::GUID_t::GUID_t [0x00D13D96+285590]
+	Microsoft::Applications::Events::GUID_t::GUID_t [0x00CFF196+200598]
+	Microsoft::Applications::Events::GUID_t::GUID_t [0x00CE169F+79007]
+	Microsoft::Applications::Events::GUID_t::GUID_t [0x00CE0709+75017]
+	Microsoft::Applications::Events::GUID_t::GUID_t [0x00CE10ED+77549]
+	sqlite3_dbdata_init [0x0114052C+588268]
+	Microsoft::Applications::Events::FromJSON [0x01200C86+661174]
+	Microsoft::Applications::Events::FromJSON [0x012005A8+659416]
+	Microsoft::Applications::Events::FromJSON [0x011F1344+597364]
+	Microsoft::Applications::Events::FromJSON [0x01201457+663175]
+	Microsoft::Applications::Events::time_ticks_t::time_ticks_t [0x00EF3CDD+827501]
+	Microsoft::Applications::Events::time_ticks_t::time_ticks_t [0x00EE7438+776136]
+	Microsoft::Applications::Events::time_ticks_t::time_ticks_t [0x00EE761A+776618]
+	Microsoft::Applications::Events::time_ticks_t::time_ticks_t [0x00ECFA65+679413]
+	BaseThreadInitThunk [0x76817BA9+25]
+	RtlInitializeExceptionChain [0x77E2C0CB+107]
+	RtlClearBits [0x77E2C04F+191]
+</msg>
+<arg>${URL}</arg>
+<arg>edge</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="FAIL" start="2025-02-17T20:42:47.331208" elapsed="12.561253">WebDriverException: Message: unknown error: net::ERR_NAME_NOT_RESOLVED
+  (Session info: MicrosoftEdge=132.0.2957.140)
+Stacktrace:
+	GetHandleVerifier [0x0103ACE3+37987]
+	Microsoft::Applications::Events::time_ticks_t::time_ticks_t [0x00EDE1C6+738646]
+	Microsoft::Applications::Events::ILogConfiguration::operator* [0x00CB421A+3482]
+	Microsoft::Applications::Events::ILogConfiguration::GetModules [0x00CB13AA+53994]
+	Microsoft::Applications::Events::ILogConfiguration::GetModules [0x00CA7C91+15313]
+	Microsoft::Applications::Events::ILogConfiguration::GetModules [0x00CA8D15+19541]
+	Microsoft::Applications::Events::ILogConfiguration::GetModules [0x00CA7F28+15976]
+	Microsoft::Applications::Events::ILogConfiguration::GetModules [0x00CA7A44+14724]
+	Microsoft::Applications::Events::ILogConfiguration::GetModules [0x00CA791F+14431]
+    [ Message content over the limit has been removed. ]
+	Microsoft::Applications::Events::GUID_t::GUID_t [0x00CFF196+200598]
+	Microsoft::Applications::Events::GUID_t::GUID_t [0x00CE169F+79007]
+	Microsoft::Applications::Events::GUID_t::GUID_t [0x00CE0709+75017]
+	Microsoft::Applications::Events::GUID_t::GUID_t [0x00CE10ED+77549]
+	sqlite3_dbdata_init [0x0114052C+588268]
+	Microsoft::Applications::Events::FromJSON [0x01200C86+661174]
+	Microsoft::Applications::Events::FromJSON [0x012005A8+659416]
+	Microsoft::Applications::Events::FromJSON [0x011F1344+597364]
+	Microsoft::Applications::Events::FromJSON [0x01201457+663175]
+	Microsoft::Applications::Events::time_ticks_t::time_ticks_t [0x00EF3CDD+827501]
+	Microsoft::Applications::Events::time_ticks_t::time_ticks_t [0x00EE7438+776136]
+	Microsoft::Applications::Events::time_ticks_t::time_ticks_t [0x00EE761A+776618]
+	Microsoft::Applications::Events::time_ticks_t::time_ticks_t [0x00ECFA65+679413]
+	BaseThreadInitThunk [0x76817BA9+25]
+	RtlInitializeExceptionChain [0x77E2C0CB+107]
+	RtlClearBits [0x77E2C04F+191]</status>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>username_field</arg>
+<arg>${USERNAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2025-02-17T20:42:59.894377" elapsed="0.000000"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>password_field</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2025-02-17T20:42:59.895392" elapsed="0.000000"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<arg>login_button</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="NOT RUN" start="2025-02-17T20:42:59.896379" elapsed="0.000000"/>
+</kw>
+<kw name="Wait Until Page Contains Element" owner="SeleniumLibrary">
+<arg>dashboard_element</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="NOT RUN" start="2025-02-17T20:42:59.897383" elapsed="0.000000"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="NOT RUN" start="2025-02-17T20:42:59.898557" elapsed="0.000000"/>
+</kw>
+<tag>login</tag>
+<status status="FAIL" start="2025-02-17T20:42:47.330150" elapsed="12.568975">WebDriverException: Message: unknown error: net::ERR_NAME_NOT_RESOLVED
+  (Session info: MicrosoftEdge=132.0.2957.140)
+Stacktrace:
+	GetHandleVerifier [0x0103ACE3+37987]
+	Microsoft::Applications::Events::time_ticks_t::time_ticks_t [0x00EDE1C6+738646]
+	Microsoft::Applications::Events::ILogConfiguration::operator* [0x00CB421A+3482]
+	Microsoft::Applications::Events::ILogConfiguration::GetModules [0x00CB13AA+53994]
+	Microsoft::Applications::Events::ILogConfiguration::GetModules [0x00CA7C91+15313]
+	Microsoft::Applications::Events::ILogConfiguration::GetModules [0x00CA8D15+19541]
+	Microsoft::Applications::Events::ILogConfiguration::GetModules [0x00CA7F28+15976]
+	Microsoft::Applications::Events::ILogConfiguration::GetModules [0x00CA7A44+14724]
+	Microsoft::Applications::Events::ILogConfiguration::GetModules [0x00CA791F+14431]
+    [ Message content over the limit has been removed. ]
+	Microsoft::Applications::Events::GUID_t::GUID_t [0x00CFF196+200598]
+	Microsoft::Applications::Events::GUID_t::GUID_t [0x00CE169F+79007]
+	Microsoft::Applications::Events::GUID_t::GUID_t [0x00CE0709+75017]
+	Microsoft::Applications::Events::GUID_t::GUID_t [0x00CE10ED+77549]
+	sqlite3_dbdata_init [0x0114052C+588268]
+	Microsoft::Applications::Events::FromJSON [0x01200C86+661174]
+	Microsoft::Applications::Events::FromJSON [0x012005A8+659416]
+	Microsoft::Applications::Events::FromJSON [0x011F1344+597364]
+	Microsoft::Applications::Events::FromJSON [0x01201457+663175]
+	Microsoft::Applications::Events::time_ticks_t::time_ticks_t [0x00EF3CDD+827501]
+	Microsoft::Applications::Events::time_ticks_t::time_ticks_t [0x00EE7438+776136]
+	Microsoft::Applications::Events::time_ticks_t::time_ticks_t [0x00EE761A+776618]
+	Microsoft::Applications::Events::time_ticks_t::time_ticks_t [0x00ECFA65+679413]
+	BaseThreadInitThunk [0x76817BA9+25]
+	RtlInitializeExceptionChain [0x77E2C0CB+107]
+	RtlClearBits [0x77E2C04F+191]</status>
+</test>
+<status status="FAIL" start="2025-02-17T20:42:46.948530" elapsed="12.955612"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="0" fail="1" skip="0">login</stat>
+</tag>
+<suite>
+<stat pass="0" fail="1" skip="0" id="s1" name="Basic Rf1">Basic Rf1</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2025-02-17T20:42:48.149696" level="WARN">The msedgedriver version (131.0.2903.86) detected in PATH at C:\Python37\Scripts\msedgedriver.exe might not be compatible with the detected MicrosoftEdge version (132.0.2957.140); currently, msedgedriver 132.0.2957.164 is recommended for MicrosoftEdge 132.*, so it is advised to delete the driver in PATH and retry</msg>
+</errors>
+</robot>
